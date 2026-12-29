@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-He is currently a lecturer with **Xi'an University of Posts & Telecommunications**. His current research interests include multi-agent collaboration driven by large language models and computational social science.
+He is currently a lecturer with **Xi'an University of Posts & Telecommunications**.\ His research interests include multi-agent collaboration driven by large language models (LLMs) and computational social science.
 
 ## Work and Research Experience
 * **2026.10 - Present**: Lecturer (School of Artificial Intelligence, School of Automation), Xi'an University of Posts and Telecommunications, China
