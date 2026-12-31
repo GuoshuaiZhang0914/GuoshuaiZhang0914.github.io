@@ -15,10 +15,10 @@ His research interests include multi-agent collaboration driven by large languag
 ## Work and Research Experience (工作与科研经历)
 * **2026.10 - Present**: Lecturer (School of Artificial Intelligence, School of Automation), Xi'an University of Posts and Telecommunications, China\
   西安邮电大学，人工智能学院、自动化学院，讲师
-* **2026.03 - 2026.08**: Academic Visitor, Edinburgh Napier University (Centre for Artificial Intelligence & Robotics), United Kingdom\
-  爱丁堡龙比亚大学，人工智能与机器人中心，访问学者
 * **2023.08 - 2026.09**: Assistant Researcher (Postdoctoral Fellow) (School of Electronic Engineering), Xidian University, China\
   西安电子科技大学，电子工程学院，助理研究员（全职博士后）
+* **2026.03 - 2026.08**: Academic Visitor, Edinburgh Napier University (Centre for Artificial Intelligence & Robotics), United Kingdom\
+  爱丁堡龙比亚大学，人工智能与机器人中心，访问学者
 
 ## Education (教育经历)
 * **Doctor of Philosophy**, **Xidian University**, Xi’an, China. Sep 2019 to Jun 2023\
