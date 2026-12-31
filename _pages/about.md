@@ -13,11 +13,11 @@ His research interests include multi-agent collaboration driven by large languag
 西安邮电大学人工智能学院、自动化学院，讲师，博士。主要从事人工智能与社会科学、认知科学交叉领域的研究。研究兴趣：大语言模型驱动的智能体群体行为、情感认知、分工协作机理。
 
 ## Work and Research Experience
-* **2026.10 - Present**: Lecturer (School of Artificial Intelligence, School of Automation), Xi'an University of Posts and Telecommunications, China
+* **2026.10 - Present**: Lecturer (School of Artificial Intelligence, School of Automation), Xi'an University of Posts and Telecommunications, China\
   西安邮电大学，人工智能学院，自动化学院，讲师
-* **2026.03 - 2026.08**: Academic Visitor, Edinburgh Napier University (Centre for Artificial Intelligence & Robotics), United Kingdom
+* **2026.03 - 2026.08**: Academic Visitor, Edinburgh Napier University (Centre for Artificial Intelligence & Robotics), United Kingdom\
   爱丁堡龙比亚大学，人工智能与机器人中心，访问学者
-* **2023.08 - 2026.09**: Assistant Researcher (Postdoctoral Fellow) (School of Electronic Engineering), Xidian University, China
+* **2023.08 - 2026.09**: Assistant Researcher (Postdoctoral Fellow) (School of Electronic Engineering), Xidian University, China\
   西安电子科技大学，电子工程学院，助理研究员（全职博士后）
 
 ## Education
