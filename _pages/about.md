@@ -12,7 +12,7 @@ His research interests include multi-agent collaboration driven by large languag
 
 西安邮电大学人工智能学院、自动化学院，讲师，博士。主要从事人工智能与社会科学、认知科学交叉领域的研究。研究兴趣：大语言模型驱动的智能体群体行为、情感认知、分工协作机理。
 
-## Work and Research Experience
+## Work and Research Experience (工作与科研经历)
 * **2026.10 - Present**: Lecturer (School of Artificial Intelligence, School of Automation), Xi'an University of Posts and Telecommunications, China\
   西安邮电大学，人工智能学院、自动化学院，讲师
 * **2026.03 - 2026.08**: Academic Visitor, Edinburgh Napier University (Centre for Artificial Intelligence & Robotics), United Kingdom\
@@ -20,7 +20,7 @@ His research interests include multi-agent collaboration driven by large languag
 * **2023.08 - 2026.09**: Assistant Researcher (Postdoctoral Fellow) (School of Electronic Engineering), Xidian University, China\
   西安电子科技大学，电子工程学院，助理研究员（全职博士后）
 
-## Education
+## Education (教育经历)
 * **Doctor of Philosophy**, **Xidian University**, Xi’an, China. Sep 2019 to Jun 2023\
 Dissertation: Events and Behaviors Prediction with Virtual Social Scenes. Major: Electronic Science and Technology\
 Supervisor:Prof. Jiaji Wu ([吴家骥 教授](https://web.xidian.edu.cn/wujj/))\
