@@ -10,7 +10,7 @@ redirect_from:
 He is currently a lecturer with School of Artificial Intelligence, School of Automation, **Xi'an University of Posts & Telecommunications**.\
 His research interests include multi-agent collaboration driven by large language models (LLMs) and computational social science.
 
-西安邮电大学人工智能学院、自动化学院，讲师。主要从事人工智能与社会科学、认知科学交叉领域的研究。主要研究兴趣包括：大语言模型驱动的智能体群体行为、情感认知、分工协作机理。
+西安邮电大学人工智能学院、自动化学院，讲师，博士。主要从事人工智能与社会科学、认知科学交叉领域的研究。研究兴趣：大语言模型驱动的智能体群体行为、情感认知、分工协作机理。
 
 ## Work and Research Experience
 * **2026.10 - Present**: Lecturer (School of Artificial Intelligence, School of Automation), Xi'an University of Posts and Telecommunications, China
